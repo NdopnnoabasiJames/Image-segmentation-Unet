@@ -1,0 +1,9 @@
+tensorflow-macos>=2.16
+tensorflow-metal>=1.2
+tensorflow-datasets>=4.9
+
+numpy>=1.24
+matplotlib>=3.7
+opencv-python>=4.8
+pillow>=10.0
+tqdm>=4.65
